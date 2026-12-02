@@ -1,5 +1,5 @@
 {
-  "originHash" : "74c5f2048625a90e0d801ddb26bce00f02c4a9837b2002003b546322ed7bda11",
+  "originHash" : "a2a764dc8b29e8626ad073beee5283184126edbebee6b4c0d6a45e2853ceb919",
   "pins" : [
     {
       "identity" : "eventsource",
@@ -13,10 +13,9 @@
     {
       "identity" : "mlx-audio-swift",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/Blaizzy/mlx-audio-swift.git",
+      "location" : "https://github.com/Trans-N-ai/mlx-audio-swift.git",
       "state" : {
-        "revision" : "aeff9383c587470b0cdbd575c3008d230780eec7",
-        "version" : "0.2.0"
+        "revision" : "d09f90b6ddef4d85998d0b22b3a4e16d2638ecf1"
       }
     },
     {
