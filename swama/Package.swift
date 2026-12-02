@@ -40,9 +40,12 @@ let package = Package(
             traits: []
         ),
         .package(url: "https://github.com/ml-explore/mlx-swift", exact: "0.33.0"),
+        // Trans-N-ai fork of Blaizzy/mlx-audio-swift 0.2.0 plus one commit that marks two
+        // Irodori sampler functions @_optimize(none): the Swift 6.4 optimiser crashes on them
+        // in release builds. Return to the upstream release once it builds on Swift 6.4.
         .package(
-            url: "https://github.com/Blaizzy/mlx-audio-swift.git",
-            exact: "0.2.0"
+            url: "https://github.com/Trans-N-ai/mlx-audio-swift.git",
+            revision: "d09f90b6ddef4d85998d0b22b3a4e16d2638ecf1"
         ),
     ],
     targets: [
